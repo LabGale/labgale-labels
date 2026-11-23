@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "template_id": "ai-magistrale-57x31-nbp-001",
+  "name": "Magistrale 57 × 31 — NBP etichetta unica",
+  "description": "Preparato magistrale: tutti i dati NBP 9.2 in una sola etichetta (uso, conservazione e prezzo praticato inclusi). Testi lunghi da verificare in anteprima.",
+  "print_profile": {
+    "media": "label",
+    "copies": 1,
+    "margin_mm": 5.0,
+    "gap_x_mm": 2.0,
+    "gap_y_mm": 2.0,
+    "offset_x_mm": 0.0,
+    "offset_y_mm": 0.0
+  },
+  "safety_margin_mm": 0.5,
+  "category": "magistrale",
+  "dimensions": {
+    "width_mm": 57.0,
+    "height_mm": 31.0,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "farmacia_nome",
+      "name": "Farmacia",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 0.6
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 2.5
+      },
+      "text": "{{farmacia_nome}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 6.0,
+        "bold": true,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "farmacia_recapiti",
+      "name": "Indirizzo e telefono",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 3.1
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 2.1
+      },
+      "text": "{{farmacia_indirizzo}} · Tel. {{farmacia_telefono}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "medico_paziente",
+      "name": "Medico e paziente",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 5.3
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 4.7
+      },
+      "text": "Medico: {{medico}}; Paz.: {{paziente}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.5,
+        "bold": true,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "contenuto_uso",
+      "name": "Contenuto, posologia e uso",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 10.1
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 4.2
+      },
+      "text": "{{contenuto}} · {{posologia}} · {{modalita_uso}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "composizione",
+      "name": "Composizione",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 14.3
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 7.7
+      },
+      "text": "{{composizione_etichetta}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "conservazione_avvertenze",
+      "name": "Conservazione e avvertenze",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 22.0
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 4.2
+      },
+      "text": "Conserv.: {{conservazione}} · {{avvertenze_compatto}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "fuori_portata_bambini",
+      "name": "Fuori portata bambini",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 26.2
+      },
+      "size": {
+        "width_mm": 36.0,
+        "height_mm": 2.1
+      },
+      "text": "Tenere fuori dalla portata dei bambini",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": true,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "prezzo_praticato",
+      "name": "Prezzo praticato",
+      "type": "text",
+      "position": {
+        "x_mm": 37.5,
+        "y_mm": 26.2
+      },
+      "size": {
+        "width_mm": 18.5,
+        "height_mm": 2.1
+      },
+      "text": "{{prezzo_visualizzato}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": true,
+        "italic": false,
+        "alignment": "right"
+      }
+    },
+    {
+      "id": "riferimento_date",
+      "name": "Riferimento e date",
+      "type": "text",
+      "position": {
+        "x_mm": 1.0,
+        "y_mm": 28.3
+      },
+      "size": {
+        "width_mm": 55.0,
+        "height_mm": 2.1
+      },
+      "text": "N. {{numero_lotto}} · Prep. {{data_preparazione_breve}} · Entro {{data_scadenza_breve}}",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    }
+  ]
+}

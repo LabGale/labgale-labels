@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Tests and development tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+*.whl
+*.dmg
+*.app/
+*.AppImage
+*.spec
+.flet/
+.dart_tool/
+flutter/
+/demo-label.pdf
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+config.local.*
+settings.local.*
+credentials*.json
+secrets*.json
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.crt
+
+# Local databases, exports, logs, and temporary files
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.bson
+*.dump
+*.archive
+*.backup
+*.bak
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# Operating system and editor files
+.DS_Store
+.AppleDouble
+._*
+.vscode/
+.idea/

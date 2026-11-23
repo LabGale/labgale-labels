@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "template_id": "labgale-officinale_nbp_57x31-v1",
+  "name": "Officinale NBP · 57 × 31 mm",
+  "category": "officinale",
+  "dimensions": {
+    "width_mm": 57,
+    "height_mm": 31,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "pharmacy_name",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 0.7
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.5
+      },
+      "style": {
+        "font_size_pt": 6.5,
+        "bold": true
+      },
+      "text": "{{farmacia_nome}}"
+    },
+    {
+      "id": "pharmacy_address",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 3.3
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.3
+      },
+      "style": {
+        "font_size_pt": 5,
+        "bold": false
+      },
+      "text": "{{farmacia_indirizzo}} · Tel. {{farmacia_telefono}}"
+    },
+    {
+      "id": "identity",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 5.9
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 4.5
+      },
+      "style": {
+        "font_size_pt": 5.8,
+        "bold": true
+      },
+      "text": "{{titolo_monografia}}"
+    },
+    {
+      "id": "content",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 10.5
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.5
+      },
+      "style": {
+        "font_size_pt": 6,
+        "bold": false
+      },
+      "text": "{{contenuto}} · {{modalita_uso}}"
+    },
+    {
+      "id": "composition",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 13.2
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 7.3
+      },
+      "style": {
+        "font_size_pt": 6,
+        "bold": false
+      },
+      "text": "{{composizione_etichetta}}"
+    },
+    {
+      "id": "children",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 20.8
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.3
+      },
+      "style": {
+        "font_size_pt": 5.8,
+        "bold": true
+      },
+      "text": "Tenere fuori dalla portata dei bambini"
+    },
+    {
+      "id": "instructions",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 23.3
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.2
+      },
+      "style": {
+        "font_size_pt": 5,
+        "bold": false
+      },
+      "text": "Uso e conservazione: etichetta aggiuntiva"
+    },
+    {
+      "id": "reference",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 25.7
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.1
+      },
+      "style": {
+        "font_size_pt": 5,
+        "bold": false
+      },
+      "text": "N. {{numero_lotto}} · {{prezzo_visualizzato}}"
+    },
+    {
+      "id": "dates",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 28
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.3
+      },
+      "style": {
+        "font_size_pt": 5,
+        "bold": false
+      },
+      "text": "Prep. {{data_preparazione_breve}} · Entro {{data_scadenza_breve}}"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "labgale-labels"
+version = "0.7.2"
+description = "LabGale Labels - editor professionale per etichette galeniche"
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "flet==1.1.0",
+    "pymongo",
+    "reportlab",
+    "pydantic",
+    "pillow",
+    "qrcode",
+    "python-dateutil",
+    "keyring",
+    "cryptography",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff", "pypdf"]
+build = ["flet-cli==1.1.0"]
+
+[project.scripts]
+labgale-labels = "labgale_labels.main:main"
+
+[tool.flet]
+product = "LabGale Labels"
+org = "it.labgale"
+bundle_id = "it.labgale.labels"
+
+[tool.flet.app]
+path = "src"
+module = "desktop_main.py"
+
+[tool.flet.macos]
+artifact = "LabGale Labels"
+target_arch = ["arm64"]
+
+[tool.flet.macos.entitlement]
+"com.apple.security.files.user-selected.read-write" = true
+
+[tool.flet.windows]
+artifact = "labgale-labels"
+
+[tool.flet.linux]
+artifact = "labgale-labels"
+categories = ["Office"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/labgale_labels"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"

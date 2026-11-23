@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "template_id": "labgale-magistrale-capsule-57x31-v1",
+  "name": "Etichetta magistrale capsule · 57 × 31 mm",
+  "category": "magistrale",
+  "dimensions": {
+    "width_mm": 57.0,
+    "height_mm": 31.0,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "pharmacy_name",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 0.45
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.35
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 6.25,
+        "bold": true,
+        "alignment": "left"
+      },
+      "text": "Farmacia Barbacovi"
+    },
+    {
+      "id": "pharmacy_addr",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 2.83
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.0
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "Via Benacense 11/B, 38068 Rovereto (TN) - Tel. 0464421373"
+    },
+    {
+      "id": "rule_header",
+      "type": "line",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 5.05
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 0.3
+      },
+      "stroke_width_pt": 0.4,
+      "stroke_color": "#222222"
+    },
+    {
+      "id": "patient_doctor",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 5.27
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 1.98
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "Paziente: {{paziente}}; Medico: {{medico}}"
+    },
+    {
+      "id": "content",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 7.42
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.2
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.3,
+        "bold": true,
+        "alignment": "left"
+      },
+      "text": "Contenuto: {{contenuto}}"
+    },
+    {
+      "id": "posologia",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 9.63
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 1.97
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "Posologia: {{posologia}}"
+    },
+    {
+      "id": "rule_formula",
+      "type": "line",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 11.9
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 0.3
+      },
+      "stroke_width_pt": 0.4,
+      "stroke_color": "#222222"
+    },
+    {
+      "id": "composition",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 12.12
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 6.35
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "Composizione: {{composizione_per_unita}}"
+    },
+    {
+      "id": "rule_warnings",
+      "type": "line",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 18.73
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 0.3
+      },
+      "stroke_width_pt": 0.4,
+      "stroke_color": "#222222"
+    },
+    {
+      "id": "warnings",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 18.96
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 6.22
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": true,
+        "alignment": "left"
+      },
+      "text": "{{avvertenze_compatto}}"
+    },
+    {
+      "id": "usage",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 25.26
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 1.85
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": true,
+        "alignment": "left"
+      },
+      "text": "{{modalita_uso}}"
+    },
+    {
+      "id": "rule_footer",
+      "type": "line",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 27.22
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 0.3
+      },
+      "stroke_width_pt": 0.4,
+      "stroke_color": "#222222"
+    },
+    {
+      "id": "number",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 27.45
+      },
+      "size": {
+        "width_mm": 28,
+        "height_mm": 2.0
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "N. {{numero_lotto}}"
+    },
+    {
+      "id": "price",
+      "type": "text",
+      "position": {
+        "x_mm": 29.1,
+        "y_mm": 27.45
+      },
+      "size": {
+        "width_mm": 26.4,
+        "height_mm": 2.0
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "right"
+      },
+      "text": "{{prezzo_visualizzato}}"
+    },
+    {
+      "id": "prepared",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 29.18
+      },
+      "size": {
+        "width_mm": 28,
+        "height_mm": 1.82
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": false,
+        "alignment": "left"
+      },
+      "text": "Prep.: {{data_preparazione_breve}}"
+    },
+    {
+      "id": "expires",
+      "type": "text",
+      "position": {
+        "x_mm": 29,
+        "y_mm": 29.18
+      },
+      "size": {
+        "width_mm": 26.5,
+        "height_mm": 1.82
+      },
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 5.0,
+        "bold": true,
+        "alignment": "right"
+      },
+      "text": "Scad.: {{data_scadenza_breve}}"
+    }
+  ]
+}

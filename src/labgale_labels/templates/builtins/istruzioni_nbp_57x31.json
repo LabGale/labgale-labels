@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "template_id": "labgale-istruzioni_nbp_57x31-v1",
+  "name": "Istruzioni NBP · 57 × 31 mm",
+  "category": "generic",
+  "dimensions": {
+    "width_mm": 57,
+    "height_mm": 31,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "pharmacy_name",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 0.7
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.5
+      },
+      "style": {
+        "font_size_pt": 6.5,
+        "bold": true
+      },
+      "text": "{{farmacia_nome}}"
+    },
+    {
+      "id": "pharmacy_address",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 3.3
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.3
+      },
+      "style": {
+        "font_size_pt": 5,
+        "bold": false
+      },
+      "text": "{{farmacia_indirizzo}} · Tel. {{farmacia_telefono}}"
+    },
+    {
+      "id": "reference",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 5.9
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.4
+      },
+      "style": {
+        "font_size_pt": 6,
+        "bold": true
+      },
+      "text": "Istruzioni · N. {{numero_lotto}}"
+    },
+    {
+      "id": "use",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 8.6
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 6
+      },
+      "style": {
+        "font_size_pt": 6,
+        "bold": false
+      },
+      "text": "{{modalita_uso}} · {{posologia}}"
+    },
+    {
+      "id": "storage",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 14.9
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 4.8
+      },
+      "style": {
+        "font_size_pt": 6,
+        "bold": false
+      },
+      "text": "Conservazione: {{conservazione}}"
+    },
+    {
+      "id": "children",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 20
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 2.3
+      },
+      "style": {
+        "font_size_pt": 5.8,
+        "bold": true
+      },
+      "text": "Tenere fuori dalla portata dei bambini"
+    },
+    {
+      "id": "warnings",
+      "type": "text",
+      "position": {
+        "x_mm": 1.5,
+        "y_mm": 22.6
+      },
+      "size": {
+        "width_mm": 54,
+        "height_mm": 7.5
+      },
+      "style": {
+        "font_size_pt": 5.8,
+        "bold": false
+      },
+      "text": "{{avvertenze}}"
+    }
+  ]
+}

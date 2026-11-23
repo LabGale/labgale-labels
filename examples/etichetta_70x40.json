@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "template_id": "example_70x40",
+  "name": "Esempio 70 x 40 mm",
+  "category": "generic",
+  "dimensions": {
+    "width_mm": 70.0,
+    "height_mm": 40.0,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "title",
+      "type": "text",
+      "position": {
+        "x_mm": 3.0,
+        "y_mm": 3.0
+      },
+      "size": {
+        "width_mm": 64.0,
+        "height_mm": 8.0
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "nome_preparazione",
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 10.0,
+        "bold": true,
+        "italic": false,
+        "alignment": "center"
+      }
+    },
+    {
+      "id": "rule",
+      "type": "line",
+      "position": {
+        "x_mm": 3.0,
+        "y_mm": 12.0
+      },
+      "size": {
+        "width_mm": 64.0,
+        "height_mm": 2.0
+      },
+      "visible": true,
+      "locked": false,
+      "stroke_width_pt": 0.5,
+      "stroke_color": "#222222",
+      "fill_color": null
+    },
+    {
+      "id": "usage",
+      "type": "text",
+      "position": {
+        "x_mm": 3.0,
+        "y_mm": 15.0
+      },
+      "size": {
+        "width_mm": 64.0,
+        "height_mm": 7.0
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "modalita_uso",
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 8.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "expiry",
+      "type": "text",
+      "position": {
+        "x_mm": 3.0,
+        "y_mm": 26.0
+      },
+      "size": {
+        "width_mm": 64.0,
+        "height_mm": 6.0
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "data_scadenza",
+      "style": {
+        "font_family": "Helvetica",
+        "font_size_pt": 8.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    }
+  ]
+}

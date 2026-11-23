@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "template_id": "labgale-job-officinale-57x31",
+  "name": "LabGale · officinale · flusso 57 × 31",
+  "description": "Lavori LabGale: contenuto completo su parti numerate a 6 pt.",
+  "created_at": null,
+  "modified_at": null,
+  "print_profile": {
+    "media": "label",
+    "copies": 1,
+    "margin_mm": 5.0,
+    "gap_x_mm": 2.0,
+    "gap_y_mm": 2.0,
+    "offset_x_mm": 0.0,
+    "offset_y_mm": 0.0
+  },
+  "safety_margin_mm": 0.0,
+  "background": null,
+  "category": "officinale",
+  "dimensions": {
+    "width_mm": 57.0,
+    "height_mm": 31.0,
+    "orientation": "landscape"
+  },
+  "elements": [
+    {
+      "id": "job-header",
+      "name": "",
+      "group_id": null,
+      "type": "text",
+      "position": {
+        "x_mm": 2.0,
+        "y_mm": 1.5
+      },
+      "size": {
+        "width_mm": 53.0,
+        "height_mm": 6.0
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "job_intestazione",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 6.0,
+        "bold": true,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "job-flow",
+      "name": "",
+      "group_id": null,
+      "type": "text",
+      "position": {
+        "x_mm": 2.0,
+        "y_mm": 8.0
+      },
+      "size": {
+        "width_mm": 53.0,
+        "height_mm": 18.0
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "job_contenuto",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 6.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    },
+    {
+      "id": "job-part",
+      "name": "",
+      "group_id": null,
+      "type": "text",
+      "position": {
+        "x_mm": 2.0,
+        "y_mm": 27.5
+      },
+      "size": {
+        "width_mm": 53.0,
+        "height_mm": 2.5
+      },
+      "visible": true,
+      "locked": false,
+      "text": null,
+      "field": "job_parte",
+      "style": {
+        "font_family": "Helvetica",
+        "color": "#000000",
+        "font_size_pt": 6.0,
+        "bold": false,
+        "italic": false,
+        "alignment": "left"
+      }
+    }
+  ]
+}
