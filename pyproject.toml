@@ -9,7 +9,7 @@ description = "LabGale Labels - editor professionale per etichette galeniche"
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
 dependencies = [
-    "flet==1.1.0",
+    "flet==1.1.3",
     "pymongo",
     "reportlab",
     "pydantic",
@@ -22,7 +22,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov", "ruff", "pypdf"]
-build = ["flet-cli==1.1.0"]
+build = ["flet-cli==1.1.3"]
 
 [project.scripts]
 labgale-labels = "labgale_labels.main:main"

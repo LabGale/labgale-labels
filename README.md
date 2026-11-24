@@ -1,6 +1,6 @@
 # LabGale Labels 0.7.2
 
-Editor desktop Python 3.14 / Flet 1.1.0 per etichette galeniche. Documenti in
+Editor desktop Python 3.14 / Flet 1.1.3 per etichette galeniche. Documenti in
 millimetri, JSON e PDF ReportLab. Il progetto usa il client LabGale esistente
 quando viene integrato; l'avvio standalone non apre connessioni MongoDB.
 
@@ -297,7 +297,7 @@ undo e trascinamento della vista iniziato sopra l'etichetta.
 
 0.6.0 riorganizza l’interfaccia, centralizza gli hit-test e i gesti del canvas,
 corregge il conflitto tap/pan-cancel, aggiunge panoramica e scorciatoie con protezione
-degli input. Le prove includono interazione reale nel browser Flet 1.1.0 e la suite
+degli input. Le prove includono interazione reale nel browser Flet 1.1.3 e la suite
 di regressione (129 test), lint e formattazione; la prova su desktop nativo e
 stampante fisica resta da eseguire.
 

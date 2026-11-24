@@ -1,6 +1,6 @@
 # Integrazione LabGale → LabGale Labels 0.7.2
 
-Data verifica: 11 novembre 2026. Python 3.14, Flet 1.1.0.
+Data verifica: 11 novembre 2026. Python 3.14, Flet 1.1.3.
 
 > Aggiornamento 0.7.1: con «Etichetta unica» il gestionale trasferisce ora il
 > proprio layout risolto e Labels lo apre come documento modificabile.
