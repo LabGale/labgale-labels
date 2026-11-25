@@ -52,6 +52,32 @@ def test_thin_line_geometry_stays_thin():
     assert e.size.height_mm == 0.3
 
 
+def test_preview_can_be_turned_off_from_toolbar_after_closing_data_dialog():
+    page = MagicMock(width=1420, height=900)
+    with patch.object(ft.Control, "update"):
+        editor = LabelsEditor(page)
+        layout = page.add.call_args.args[0]
+        toolbar = layout.controls[0].content
+        preview_controls = toolbar.controls[1].content.controls
+        switch = next(control for control in preview_controls if isinstance(control, ft.Switch))
+        event = SimpleNamespace(control=switch)
+
+        switch.value = True
+        switch.on_change(event)
+        assert editor.preview_mode and editor.properties.disabled
+
+        editor._open_data(None)
+        dialog = page.show_dialog.call_args.args[0]
+        assert switch not in dialog.content.content.controls
+        dialog.actions[0].on_click(None)
+        page.pop_dialog.assert_called_once_with()
+        assert editor.preview_mode and switch.value
+
+        switch.value = False
+        switch.on_change(event)
+        assert not editor.preview_mode and not editor.properties.disabled
+
+
 @pytest.mark.parametrize("scale", [5.25, 7.5, 12])
 def test_resize_ui_uses_origin_and_persists_once(scale):
     with patch.object(ft.Control, "update"):

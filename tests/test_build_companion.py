@@ -1,6 +1,7 @@
 import runpy
 import subprocess
 import sys
+import tomllib
 from pathlib import Path
 
 import pytest
@@ -23,6 +24,9 @@ def test_build_uses_isolated_workdir_and_preserves_existing_artifacts(
     def run(command, *, check, cwd):
         calls.append((command, cwd))
         if command[1:4] == ["-m", "flet.cli", "build"]:
+            config = tomllib.loads((cwd / "pyproject.toml").read_text())
+            app_path = cwd / config["tool"]["flet"]["app"]["path"]
+            assert (app_path / "assets" / "icon.png").is_file()
             destination = Path(command[command.index("-o") + 1])
             executable = destination / "LabGale Labels.app/Contents/MacOS/LabGale Labels"
             executable.parent.mkdir(parents=True)

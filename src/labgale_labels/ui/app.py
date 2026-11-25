@@ -90,7 +90,13 @@ class LabelsEditor(CanvasController):
         self.ruler_y = ft.Column(spacing=0)
         self.document_title = ft.Text(size=12, color=ft.Colors.WHITE)
         self.validation_panel = ft.Column(spacing=3)
-        self.mode_switch = ft.Switch(label="Anteprima dati", on_change=self._change_mode)
+        self.mode_switch = ft.Switch(
+            label="Anteprima dati",
+            label_text_style=ft.TextStyle(color=INK, size=13),
+            active_color=FOREST,
+            active_track_color=MINT,
+            on_change=self._change_mode,
+        )
         self.media = ft.Dropdown(
             label="Supporto",
             value="label",
@@ -365,41 +371,63 @@ class LabelsEditor(CanvasController):
             expand=True,
             spacing=0,
         )
+        document_actions = ft.Row(
+            [
+                ft.Text("LabGale Labels", color="#FFFFFF", weight=ft.FontWeight.BOLD, size=17),
+                ft.Container(content=self.document_title, width=210),
+                self.undo_button,
+                self.redo_button,
+                ft.IconButton(
+                    ft.Icons.NOTE_ADD_OUTLINED,
+                    tooltip="Nuovo modello",
+                    on_click=self._new,
+                    icon_color="#FFFFFF",
+                ),
+                ft.IconButton(
+                    ft.Icons.FOLDER_OPEN,
+                    tooltip="Importa JSON",
+                    on_click=self._open_json,
+                    icon_color="#FFFFFF",
+                ),
+                ft.IconButton(
+                    ft.Icons.SAVE_OUTLINED,
+                    tooltip="Salva modello · Cmd/Ctrl+S",
+                    on_click=self._save_library,
+                    icon_color="#FFFFFF",
+                ),
+                ft.IconButton(
+                    ft.Icons.FILE_DOWNLOAD_OUTLINED,
+                    tooltip="Esporta JSON",
+                    on_click=self._save_json,
+                    icon_color="#FFFFFF",
+                ),
+                ft.Button("Modelli", on_click=self._open_models),
+            ],
+            spacing=6,
+            scroll=ft.ScrollMode.AUTO,
+            expand=True,
+        )
+        preview_actions = ft.Container(
+            bgcolor="#F0FDF4",
+            border_radius=8,
+            padding=ft.Padding.symmetric(horizontal=10, vertical=4),
+            content=ft.Row(
+                [
+                    self.mode_switch,
+                    ft.Container(width=1, height=24, bgcolor="#BBDFCD"),
+                    ft.Button("Anteprima PDF", on_click=self._export_pdf),
+                ],
+                spacing=10,
+                tight=True,
+            ),
+        )
         toolbar = ft.Container(
             padding=8,
             bgcolor=FOREST,
             content=ft.Row(
                 [
-                    ft.Text("LabGale Labels", color="#FFFFFF", weight=ft.FontWeight.BOLD, size=17),
-                    ft.Container(content=self.document_title, width=210),
-                    self.undo_button,
-                    self.redo_button,
-                    ft.IconButton(
-                        ft.Icons.NOTE_ADD_OUTLINED,
-                        tooltip="Nuovo modello",
-                        on_click=self._new,
-                        icon_color="#FFFFFF",
-                    ),
-                    ft.IconButton(
-                        ft.Icons.FOLDER_OPEN,
-                        tooltip="Importa JSON",
-                        on_click=self._open_json,
-                        icon_color="#FFFFFF",
-                    ),
-                    ft.IconButton(
-                        ft.Icons.SAVE_OUTLINED,
-                        tooltip="Salva modello · Cmd/Ctrl+S",
-                        on_click=self._save_library,
-                        icon_color="#FFFFFF",
-                    ),
-                    ft.IconButton(
-                        ft.Icons.FILE_DOWNLOAD_OUTLINED,
-                        tooltip="Esporta JSON",
-                        on_click=self._save_json,
-                        icon_color="#FFFFFF",
-                    ),
-                    ft.Button("Modelli", on_click=self._open_models),
-                    ft.Button("Anteprima PDF", on_click=self._export_pdf),
+                    document_actions,
+                    preview_actions,
                     ft.IconButton(
                         ft.Icons.TUNE,
                         tooltip="Mostra / nascondi pannello",
@@ -407,8 +435,7 @@ class LabelsEditor(CanvasController):
                         on_click=lambda e: self._toggle_inspector(),
                     ),
                 ],
-                spacing=6,
-                scroll=ft.ScrollMode.AUTO,
+                spacing=12,
             ),
         )
         self.page.add(
@@ -584,7 +611,6 @@ class LabelsEditor(CanvasController):
                         ],
                         visible=not self.editable_job,
                     ),
-                    self.mode_switch,
                     self.validation_panel,
                 ],
             )
@@ -592,7 +618,6 @@ class LabelsEditor(CanvasController):
         self._show_dialog(
             "Dati e anteprima",
             [
-                self.mode_switch,
                 ft.Button(
                     "Seleziona lavorazione",
                     disabled=self.adapter is None,
@@ -2307,7 +2332,12 @@ class LabelsEditor(CanvasController):
         return with_aliases(values)
 
     def _change_mode(self, e):
-        self.preview_mode = bool(e.control.value)
+        self._set_preview_mode(bool(e.control.value))
+
+    def _set_preview_mode(self, enabled: bool) -> None:
+        self.preview_mode = enabled
+        self.mode_switch.value = enabled
+        self._update(self.mode_switch)
         self.session.select(None)
         self._refresh()
 
@@ -2333,12 +2363,8 @@ class LabelsEditor(CanvasController):
                         raise ValueError("Lavorazione non più disponibile")
                     self.preview_values = data.values
                     self.real_data = True
-                    self.preview_mode = True
-                    self.mode_switch.value = True
-                    self._update(self.mode_switch)
                     self.page.pop_dialog()
-                    self.session.select(None)
-                    self._refresh()
+                    self._set_preview_mode(True)
                 except (ValueError, OSError, PyMongoError) as exc:
                     self._message(f"Lettura lavorazione non riuscita: {exc}", error=True)
 
