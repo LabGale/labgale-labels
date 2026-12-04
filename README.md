@@ -4,6 +4,11 @@ Editor desktop Python 3.14 / Flet 1.1.3 per etichette galeniche. Documenti in
 millimetri, JSON e PDF ReportLab. Il progetto usa il client LabGale esistente
 quando viene integrato; l'avvio standalone non apre connessioni MongoDB.
 
+## Licenza
+
+LabGale Labels è distribuito con licenza [GNU Affero General Public License
+versione 3](LICENSE) (`AGPL-3.0-only`).
+
 ## Avvio e verifiche
 
 ```bash
