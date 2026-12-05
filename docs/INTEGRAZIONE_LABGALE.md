@@ -297,3 +297,18 @@ Comandi riproducibili:
 
 Per questi motivi il vecchio motore resta disponibile: la migrazione non è stata
 resa irreversibile e non viene dichiarata pronta per sostituirlo definitivamente.
+
+## Collaudo coordinato 6B
+
+La revisione pubblica `d2dfce4e982575afad27e3729774fd1df9c3ee58`
+di Labels 0.7.2 è il riferimento Git del Gestionale 1.0.0. Sorgenti e
+modelli coincidono con la revisione precedente `33d9250`. La wheel
+include il file LICENSE e i metadati AGPL-3.0-only.
+
+Con Python 3.14.7 sono passati 175 test nel checkout e in un ambiente
+uv separato. Su macOS il client nativo Flet 1.1.3 ha ricevuto un job
+dimostrativo dal launcher del Gestionale e ha esportato un PDF
+57 × 31 mm coerente con il riferimento per testo, font e coordinate.
+Verificati anche la rilettura di un modello locale sintetico e lo scope
+del repository su MongoDB standalone effimero. Le prove su bundle
+Windows e Linux e la stampa con dispositivo restano da collaudare.
